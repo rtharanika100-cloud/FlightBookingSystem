@@ -16,5 +16,6 @@ public class Main {
         }
 
         service.displayAll();
+        sc.close();
     }
 }
